@@ -1,5 +1,28 @@
 Release history for LWP-Protocol-https
 
+6.14      2024-03-11 01:08:33Z
+    - Inherit with 'use parent' instead of 'use base' (GH#78) (Marin Tsanov)
+
+6.13      2024-02-06 01:00:50Z
+    - Fix ssl upgrade for regular host names (GH#77) (Axel Burri)
+
+6.12      2024-01-22 17:51:31Z
+    - Enable MultiHomed for IO::Socket::SSL (GH#61) (ℕicolas ℝ.)
+    - Making it possible to use IPv6 in https call through https proxy
+      environment (in case of using CONNECT method to create a tunnel) (GH#74)
+      (Dmitriy Shamatrin)
+
+6.11      2023-07-09 15:10:30Z
+    - Remove Authority section from dist.ini (GH#64) (Olaf Alders)
+    - Add very basic diagnostic information via test (GH#73) (Olaf Alders)
+    - CVE-2014-3230 - don't disable verification if only hostnames should not
+      (GH#14) (Steffen Ullrich)
+    - Make explicit requirement of Mozilla::CA obsolete (GH#72) (Steffen
+      Ullrich and Olaf Alders)
+    - Remove _in_san and _cn_match. Empty out the _check_sock hook (GH#71)
+      (Chase Whitener)
+    - Use warnings (GH#69) (Pete Houston)
+
 6.10      2020-12-17 15:42:06Z
     - Fix #39 - prevent user env from breaking the test (GH#63) (Gianni
       Ceccarelli)
